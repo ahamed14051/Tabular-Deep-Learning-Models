@@ -14,7 +14,11 @@ A curated list of tabular deep learning models with:
 | Conference (Year) | GitHub/PyPi | Paper |
 |---|---|---|
 | [ICML, 2025] | https://pypi.org/project/tabicl/ | [TabICL: A Tabular Foundation Model for In-Context Learning on Large Data](https://arxiv.org/pdf/2502.05564) |
+| [ICLR, 2023] | https://pypi.org/project/tabpfn/ | [TabPFN: A Transformer That Solves Smalltabular Classification Problems In A Second'](https://arxiv.org/pdf/2207.01848) |
+| [ICLR, 2025] | https://github.com/yandex-research/tabm | []() |
+| [ICLR, 2024] | https://pypi.org/project/pytorch-tabr | []() |
 
+ 
 
 
 ---
