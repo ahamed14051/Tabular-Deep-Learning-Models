@@ -13,10 +13,15 @@ A curated list of tabular deep learning models with:
 
 | Conference (Year) | GitHub/PyPi | Paper |
 |---|---|---|
-| [ICML, 2025] | https://pypi.org/project/tabicl/ | [TabICL: A Tabular Foundation Model for In-Context Learning on Large Data](https://arxiv.org/pdf/2502.05564) |
-| [ICLR, 2023] | https://pypi.org/project/tabpfn/ | [TabPFN: A Transformer That Solves Smalltabular Classification Problems In A Second'](https://arxiv.org/pdf/2207.01848) |
-| [ICLR, 2025] | https://github.com/yandex-research/tabm | []() |
-| [ICLR, 2024] | https://pypi.org/project/pytorch-tabr | []() |
+| [ICML, 2025] | https://pypi.org/project/tabicl/ | [TabICL](https://arxiv.org/pdf/2502.05564) |
+| [ICLR, 2023] | https://pypi.org/project/tabpfn/ | [TabPFN](https://arxiv.org/pdf/2207.01848) |
+| [ICLR, 2025] | https://github.com/yandex-research/tabm | [TabM]() |
+| [ICLR, 2024] | https://pypi.org/project/pytorch-tabr | [TabR]() |
+| [NeurIPS, 2025] |https://github.com/erelnaor3/tandem | [Tandem]() |
+| [NeurIPS, 2022] | https://pypi.org/project/rtdl_num_embeddings/ | [MLP-PLR]() |
+| [ICML, 2023] | https://pytorch-frame.readthedocs.io/en/stable/modules/nn.html#torch-frame-nn-models | [Trompt]() |
+| [NeurIPS, 2023] | https://pytorch-frame.readthedocs.io/en/stable/modules/nn.html#torch-frame-nn-models | [RestNet, FT-Transformer]() |
+| [KDD, 2024] | https://pytorch-frame.readthedocs.io/en/stable/modules/nn.html#torch-frame-nn-models | [Excelformer]() |
 
  
 
