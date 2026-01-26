@@ -21,9 +21,10 @@ A curated list of tabular deep learning models with:
 | [NeurIPS, 2022] | https://pypi.org/project/rtdl_num_embeddings/ | [MLP-PLR]() |
 | [ICML, 2023] | https://pytorch-frame.readthedocs.io/en/stable/modules/nn.html#torch-frame-nn-models | [Trompt]() |
 | [NeurIPS, 2023] | https://pytorch-frame.readthedocs.io/en/stable/modules/nn.html#torch-frame-nn-models | [RestNet, FT-Transformer]() |
+| [NeurIPS, 2023] |  https://github.com/lucidrains/tab-transformer-pytorch | [FT-Transformer]() |
 | [KDD, 2024] | https://pytorch-frame.readthedocs.io/en/stable/modules/nn.html#torch-frame-nn-models | [Excelformer]() |
 
- 
+
 
 
 ---
