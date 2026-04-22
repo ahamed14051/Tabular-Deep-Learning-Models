@@ -15,15 +15,15 @@ A curated list of tabular deep learning models with:
 |---|---|---|
 | [ICML, 2025] | https://pypi.org/project/tabicl/ | [TabICL](https://arxiv.org/pdf/2502.05564) |
 | [ICLR, 2023] | https://pypi.org/project/tabpfn/ | [TabPFN](https://arxiv.org/pdf/2207.01848) |
-| [ICLR, 2025] | https://github.com/yandex-research/tabm | [TabM]() |
-| [ICLR, 2024] | https://pypi.org/project/pytorch-tabr | [TabR]() |
-| [NeurIPS, 2025] |https://github.com/erelnaor3/tandem | [Tandem]() |
-| [NeurIPS, 2022] | https://pypi.org/project/rtdl_num_embeddings/ | [MLP-PLR]() |
-| [ICML, 2023] | https://pytorch-frame.readthedocs.io/en/stable/modules/nn.html | [Trompt]() |
-| [NeurIPS, 2023] |https://github.com/yandex-research/rtdl-revisiting-models | [RestNet, FT-Transformer]() |
-| [NeurIPS, 2023] |  https://github.com/lucidrains/tab-transformer-pytorch | [FT-Transformer]() |
-| [KDD, 2024] | https://pytorch-frame.readthedocs.io/en/stable/modules/nn.html | [Excelformer]() |
-| [] |https://pypi.org/project/pytabkit | [Real-MLP]() |
+| [ICLR, 2025] | https://github.com/yandex-research/tabm | [TabM] |
+| [ICLR, 2024] | https://pypi.org/project/pytorch-tabr | [TabR]|
+| [NeurIPS, 2025] |https://github.com/erelnaor3/tandem | [Tandem] |
+| [NeurIPS, 2022] | https://pypi.org/project/rtdl_num_embeddings/ | [MLP-PLR]|
+| [ICML, 2023] | https://pytorch-frame.readthedocs.io/en/stable/modules/nn.html | [Trompt] |
+| [NeurIPS, 2023] |https://github.com/yandex-research/rtdl-revisiting-models | [RestNet, FT-Transformer] |
+| [NeurIPS, 2023] |  https://github.com/lucidrains/tab-transformer-pytorch | [FT-Transformer]|
+| [KDD, 2024] | https://pytorch-frame.readthedocs.io/en/stable/modules/nn.html | [Excelformer] |
+| [] |https://pypi.org/project/pytabkit | [Real-MLP]|
 
 
 
